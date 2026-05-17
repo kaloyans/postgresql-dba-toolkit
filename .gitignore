@@ -1,0 +1,14 @@
+# PostgreSQL
+*.dump
+*.sql.gz
+pg_backup.log
+backup_*.log
+.pgpass
+
+# Secrets
+*.conf.local
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
